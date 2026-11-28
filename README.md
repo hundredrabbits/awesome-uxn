@@ -171,6 +171,7 @@ Implementations of the core and console.
 - [femto](https://git.phial.org/d6/nxu/raw/branch/main/femto.tal) - nano-like text editor
 - [grep](https://git.phial.org/d6/nxu/raw/branch/main/grep.tal) - minimal grep-like tool(uses regex.tal)
 - [Xrxs](https://nilfm.cc/git/xrxs/about/) - Experimental game server using the Plan 9 protocol 9p.
+- [uxned](https://github.com/devisn/uxned) - ed-like console text editor
 
 ## Development tools
 
